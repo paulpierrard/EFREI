@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Featured Movie: Inception</h1>
+                <p>
+                    A thief who enters the dreams of others to steal secrets from their subconscious is given a chance to have his criminal history erased as payment for the implantation of another person's idea into a target's subconscious.
+                </p>
+                <img src="https://image.tmdb.org/t/p/w780/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg" alt="Inception Movie Poster" style="max-width:100%;border-radius:8px;">
+            </div>
+        </section>
+        <section class="movie-grid" aria-label="Movie Grid">
+            <h2>Popular Movies</h2>
+            <div class="grid">
+            <article class="movie-card">
+                <a href="#">
+                <img src="https://image.tmdb.org/t/p/w342/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg" alt="Wonder Woman 1984 Poster">
+                </a>
+                <h3>Wonder Woman 1984</h3>
+                <p>Action, Adventure, Fantasy</p>
+            </article>
+            <article class="movie-card">
+                <a href="#">
+                <img src="https://image.tmdb.org/t/p/w342/6KErczPBROQty7QoIsaa6wJYXZi.jpg" alt="Soul Poster">
+                </a>
+                <h3>Soul</h3>
+                <p>Animation, Comedy, Drama</p>
+            </article>
+            <article class="movie-card">
+                <a href="#">
+                <img src="https://image.tmdb.org/t/p/w342/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg" alt="Tenet Poster">
+                </a>
+                <h3>Tenet</h3>
+                <p>Action, Sci-Fi, Thriller</p>
+            </article>
+            <article class="movie-card">
+                <a href="#">
+                <img src="https://image.tmdb.org/t/p/w342/2CAL2433ZeIihfX1Hb2139CX0pW.jpg" alt="The Queen's Gambit Poster">
+                </a>
+                <h3>The Queen's Gambit</h3>
+                <p>Drama, Mini-Series</p>
+            </article>
+            </div>
+        </section>
+        <section>
+            <!-- Search Form -->
+            <form action="#" method="get" style="margin-bottom: 32px;">
+                <label for="search" style="font-weight:bold;">Search Movies or Series:</label>
+                <input type="text" id="search" name="search" placeholder="Enter title..." required>
+                <button type="submit">Search</button>
+            </form>
+
+            <!-- Registration Form -->
+            <form action="#" method="post">
+                <h2>Sign Up</h2>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required><br><br>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br><br>
+                
+                <button type="submit">Register</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+<script src="assets/js/script.js"></script>
+</html>
